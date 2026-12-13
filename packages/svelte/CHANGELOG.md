@@ -1,5 +1,11 @@
 # svelte
 
+## 5.61.1
+
+### Patch Changes
+
+- fix: more accurate context preservation in derived/template await expressions ([#19570](https://github.com/sveltejs/svelte/pull/19570))
+
 ## 5.61.0
 
 ### Minor Changes
